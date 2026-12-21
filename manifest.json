@@ -7,7 +7,7 @@
   },
   "author": "nettools",
   "publisher": "nettools",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": {
     "zh-CN": "离线快速检索常见 HTTP 状态码含义与适用场景的轻量工具。",
     "en-US": "Fast offline lookup micro-app for standard HTTP status codes.",
@@ -20,7 +20,11 @@
     "apps": [
       {
         "id": "app.http-reference",
-        "name": { "zh-CN": "HTTP 状态码速查", "en-US": "HTTP Status Reference", "ja-JP": "HTTP ステータス" },
+        "name": {
+          "zh-CN": "HTTP 状态码速查",
+          "en-US": "HTTP Status Reference",
+          "ja-JP": "HTTP ステータス"
+        },
         "shortDescription": {
           "zh-CN": "支持关键词即时检索的 HTTP 状态码手册",
           "en-US": "Instant searchable reference for HTTP status codes",
@@ -29,7 +33,10 @@
         "icon": "Globe",
         "category": "developer",
         "entry": "src/HttpReferenceApp.tsx",
-        "defaultSize": { "width": 680, "height": 480 }
+        "defaultSize": {
+          "width": 680,
+          "height": 480
+        }
       }
     ]
   }
