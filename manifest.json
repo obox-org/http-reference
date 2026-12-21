@@ -16,6 +16,7 @@
   "icon": "Globe",
   "category": "developer",
   "source": "user",
+  "main": "extensions.js",
   "contributes": {
     "apps": [
       {
